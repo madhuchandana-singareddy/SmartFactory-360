@@ -1,0 +1,21 @@
+
+SUPPLY CHAIN ADMIN GUIDE
+
+1. Admin Overview
+The Admin manages the overall supply chain platform.
+
+2. Admin Responsibilities
+- Manage user accounts.
+- Assign user roles and permissions.
+- Monitor inventory operations.
+- Monitor supplier performance.
+- Review procurement activities.
+- Monitor overall business performance.
+
+3. Admin Access
+Admin can access all authorized project information, including inventory, procurement, supplier and management reports.
+
+4. Example Questions
+- What are the responsibilities of an Admin?
+- What departments are available?
+- What information can an Admin access?

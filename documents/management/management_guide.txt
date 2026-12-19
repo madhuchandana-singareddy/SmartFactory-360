@@ -1,0 +1,32 @@
+
+SUPPLY CHAIN MANAGEMENT REPORT GUIDE
+
+1. Management Overview
+Management monitors the overall performance of supply chain operations.
+
+2. Key Performance Indicators (KPIs)
+- Total Revenue
+- Total Profit
+- Inventory Turnover
+- Stockout Rate
+- Supplier Performance
+- Procurement Cost
+- Delivery Performance
+
+3. Business Insights
+Management uses KPIs to identify operational problems and improve business decisions.
+
+4. Risk Management
+Supply chain risks include stock shortages, supplier delays, excess inventory and increasing procurement costs.
+
+5. Management Responsibilities
+- Review business performance.
+- Monitor operational risks.
+- Analyze KPIs.
+- Make strategic decisions.
+- Improve supply chain efficiency.
+
+6. Example Questions
+- What are the important supply chain KPIs?
+- What are the major supply chain risks?
+- How can supply chain efficiency improve?

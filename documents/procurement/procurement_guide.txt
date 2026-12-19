@@ -1,0 +1,23 @@
+
+SUPPLY CHAIN PROCUREMENT GUIDE
+
+1. Procurement Overview
+Procurement is the process of purchasing materials and products required for business operations.
+
+2. Purchase Orders
+A purchase order is a document sent to a supplier to request goods or materials.
+
+3. Supplier Selection
+Suppliers are evaluated based on price, quality, delivery time and reliability.
+
+4. Procurement Responsibilities
+- Create purchase orders.
+- Track purchase orders.
+- Monitor purchasing costs.
+- Identify delayed orders.
+- Coordinate with suppliers.
+
+5. Example Questions
+- What is procurement?
+- What is a purchase order?
+- How are suppliers selected?

@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+venv/
+__pycache__/
+.history/
+*.pyc
+.DS_Store
+
+# Generated RAG data and vector indexes
+data/processed/
+data/vectorstore/
+data/role_vectorstore/
+
+# Python cache
+**/__pycache__/
+*.pyc

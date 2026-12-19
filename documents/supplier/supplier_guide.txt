@@ -1,0 +1,25 @@
+
+SUPPLIER MANAGEMENT GUIDE
+
+1. Supplier Overview
+Supplier management involves evaluating and monitoring suppliers who provide materials and products.
+
+2. Supplier Performance
+Supplier performance is evaluated based on quality, pricing, reliability and delivery time.
+
+3. Lead Time
+Lead time is the time taken by a supplier to deliver ordered materials.
+
+4. On-Time Delivery
+On-time delivery measures whether suppliers deliver products according to the agreed schedule.
+
+5. Supplier Manager Responsibilities
+- Monitor supplier performance.
+- Evaluate supplier ratings.
+- Track delivery delays.
+- Review supplier reliability.
+
+6. Example Questions
+- What is supplier management?
+- What is lead time?
+- How is supplier performance evaluated?

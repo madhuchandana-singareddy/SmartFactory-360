@@ -1,0 +1,47 @@
+
+SUPPLY CHAIN INVENTORY MANAGEMENT GUIDE
+
+1. Inventory Management
+
+Inventory management is the process of monitoring and controlling products stored in a warehouse.
+
+2. Stock Level
+
+Stock level represents the available quantity of a product in inventory.
+
+3. Reorder Level
+
+Reorder level is the minimum stock quantity at which a new purchase order should be considered.
+
+4. Safety Stock
+
+Safety stock is the additional inventory maintained to avoid stock shortages caused by unexpected demand or supplier delays.
+
+5. Low Stock
+
+A product is considered low stock when its available quantity falls below its defined reorder level.
+
+6. Stockout
+
+A stockout occurs when a product is unavailable when customers or production operations need it.
+
+7. Inventory Turnover
+
+Inventory turnover measures how frequently inventory is sold or consumed and replaced during a given period.
+
+8. Inventory Manager Responsibilities
+
+- Monitor stock levels.
+- Identify low-stock products.
+- Track reorder levels.
+- Monitor safety stock.
+- Reduce excess inventory.
+- Prevent stockouts.
+
+9. Example Questions
+
+- What is inventory management?
+- What is reorder level?
+- What is safety stock?
+- How can stockouts be prevented?
+- What are the responsibilities of an Inventory Manager?
