@@ -1,0 +1,222 @@
+[
+  {
+    "kind": "record",
+    "question": "For product Brandd / Fashion / PRD0000001 (product ID: PRD0000001), what is its current stock?",
+    "role": "Inventory Manager",
+    "product_id": "PRD0000001",
+    "field": "current_stock",
+    "expected": "660",
+    "answer": "The current stock for product **PRD0000001** (Brandd, Fashion) is **660 units**.",
+    "rewritten_query": "Current stock level for product PRD0000001 (Brandd Fashion)",
+    "sources": [
+      "product_id: PRD0107344\nproduct_category: Fashion\nbrand: Brandd\ncurrent_stock: 227\nreorder_level: 295\nsafety_stock: 325\ninventory_turnover: 15.51\ninventory_status: LOW STOCK\nwarehouse_id: WH496\nwarehouse_location: East",
+      "product_id: PRD0000594\nproduct_category: Fashion\nbrand: Brandc\ncurrent_stock: 9782\nreorder_level: 216\nsafety_stock: 338\ninventory_turnover: 11.09\ninventory_status: NORMAL STOCK\nwarehouse_id: WH180\nwarehouse_location: East",
+      "product_id: PRD0005532\nproduct_category: Fashion\nbrand: Branda\ncurrent_stock: 319\nreorder_level: 546\nsafety_stock: 271\ninventory_turnover: 14.37\ninventory_status: LOW STOCK\nwarehouse_id: WH089\nwarehouse_location: North",
+      "product_id: PRD0000001\nproduct_category: Fashion\nbrand: Brandd\ncurrent_stock: 660\nreorder_level: 146\nsafety_stock: 317\ninventory_turnover: 16.13\ninventory_status: NORMAL STOCK\nwarehouse_id: WH052\nwarehouse_location: North",
+      "product_id: PRD0001044\nproduct_category: Health\nbrand: Branda\ncurrent_stock: 4500\nreorder_level: 298\nsafety_stock: 459\ninventory_turnover: 13.78\ninventory_status: NORMAL STOCK\nwarehouse_id: WH049\nwarehouse_location: East"
+    ],
+    "verdict": "PASS",
+    "reason": "Target product was retrieved and answer matches CSV.",
+    "mmr_results": 3,
+    "bm25_results": 5,
+    "hybrid_results": 5
+  },
+  {
+    "kind": "record",
+    "question": "For product Brandb / Home / PRD0000002 (product ID: PRD0000002), what is its reorder level?",
+    "role": "Inventory Manager",
+    "product_id": "PRD0000002",
+    "field": "reorder_level",
+    "expected": "176",
+    "answer": "The reorder level for product **PRD0000002** (Brandb, Home) is **176**.",
+    "rewritten_query": "Reorder level for product PRD0000002 (Brandb Home)",
+    "sources": [
+      "product_id: PRD0185572\nproduct_category: Health\nbrand: Brandb\ncurrent_stock: 327\nreorder_level: 860\nsafety_stock: 183\ninventory_turnover: 15.65\ninventory_status: LOW STOCK\nwarehouse_id: WH065\nwarehouse_location: East",
+      "product_id: PRD0110587\nproduct_category: Home\nbrand: Brandc\ncurrent_stock: 327\nreorder_level: 698\nsafety_stock: 163\ninventory_turnover: 7.75\ninventory_status: LOW STOCK\nwarehouse_id: WH272\nwarehouse_location: West",
+      "product_id: PRD0063818\nproduct_category: Fashion\nbrand: Brandb\ncurrent_stock: 219\nreorder_level: 798\nsafety_stock: 436\ninventory_turnover: 5.87\ninventory_status: LOW STOCK\nwarehouse_id: WH236\nwarehouse_location: West",
+      "product_id: PRD0000002\nproduct_category: Home\nbrand: Brandb\ncurrent_stock: 1681\nreorder_level: 176\nsafety_stock: 219\ninventory_turnover: 1.11\ninventory_status: NORMAL STOCK\nwarehouse_id: WH054\nwarehouse_location: West",
+      "product_id: PRD0001044\nproduct_category: Health\nbrand: Branda\ncurrent_stock: 4500\nreorder_level: 298\nsafety_stock: 459\ninventory_turnover: 13.78\ninventory_status: NORMAL STOCK\nwarehouse_id: WH049\nwarehouse_location: East"
+    ],
+    "verdict": "PASS",
+    "reason": "Target product was retrieved and answer matches CSV.",
+    "mmr_results": 3,
+    "bm25_results": 5,
+    "hybrid_results": 5
+  },
+  {
+    "kind": "record",
+    "question": "For product Brandc / Electronics / PRD0000003 (product ID: PRD0000003), what is its safety stock?",
+    "role": "Inventory Manager",
+    "product_id": "PRD0000003",
+    "field": "safety_stock",
+    "expected": "109",
+    "answer": "The safety stock for product PRD0000003 (Brandc, Electronics) is **109**.",
+    "rewritten_query": "Safety stock for product PRD0000003 (Brandc Electronics)",
+    "sources": [
+      "product_id: PRD0010893\nproduct_category: Electronics\nbrand: Brandc\ncurrent_stock: 207\nreorder_level: 888\nsafety_stock: 268\ninventory_turnover: 3.82\ninventory_status: LOW STOCK\nwarehouse_id: WH084\nwarehouse_location: South",
+      "product_id: PRD0000513\nproduct_category: Electronics\nbrand: Brandb\ncurrent_stock: 441\nreorder_level: 266\nsafety_stock: 96\ninventory_turnover: 15.87\ninventory_status: NORMAL STOCK\nwarehouse_id: WH009\nwarehouse_location: East",
+      "product_id: PRD0000779\nproduct_category: Electronics\nbrand: Branda\ncurrent_stock: 8722\nreorder_level: 800\nsafety_stock: 442\ninventory_turnover: 3.59\ninventory_status: NORMAL STOCK\nwarehouse_id: WH006\nwarehouse_location: East",
+      "product_id: PRD0000003\nproduct_category: Electronics\nbrand: Brandc\ncurrent_stock: 8195\nreorder_level: 714\nsafety_stock: 109\ninventory_turnover: 8.38\ninventory_status: NORMAL STOCK\nwarehouse_id: WH286\nwarehouse_location: West",
+      "product_id: PRD0001044\nproduct_category: Health\nbrand: Branda\ncurrent_stock: 4500\nreorder_level: 298\nsafety_stock: 459\ninventory_turnover: 13.78\ninventory_status: NORMAL STOCK\nwarehouse_id: WH049\nwarehouse_location: East"
+    ],
+    "verdict": "PASS",
+    "reason": "Target product was retrieved and answer matches CSV.",
+    "mmr_results": 3,
+    "bm25_results": 5,
+    "hybrid_results": 5
+  },
+  {
+    "kind": "record",
+    "question": "For product Brandc / Food / PRD0000004 (product ID: PRD0000004), what is its supplier ID?",
+    "role": "Procurement Manager",
+    "product_id": "PRD0000004",
+    "field": "supplier_id",
+    "expected": "SUP0201",
+    "answer": "The supplier ID for product PRD0000004 is **SUP0201**.",
+    "rewritten_query": "Supplier ID for product PRD0000004 (Brandc Food)",
+    "sources": [
+      "product_id: PRD0161451\nproduct_category: Food\nsupplier_id: SUP1803\nsupplier_rating: 1.19\nlead_time_days: 31",
+      "product_id: PRD0000589\nproduct_category: Food\nsupplier_id: SUP0510\nsupplier_rating: 1.16\nlead_time_days: 42",
+      "product_id: PRD0113590\nproduct_category: Food\nsupplier_id: SUP1169\nsupplier_rating: 1.83\nlead_time_days: 59",
+      "product_id: PRD0000004\nproduct_category: Food\nsupplier_id: SUP0201\nsupplier_rating: 1.57\nlead_time_days: 40",
+      "product_id: PRD0001044\nproduct_category: Health\nsupplier_id: SUP2190\nsupplier_rating: 4.49\nlead_time_days: 2"
+    ],
+    "verdict": "PASS",
+    "reason": "Target product was retrieved and answer matches CSV.",
+    "mmr_results": 3,
+    "bm25_results": 5,
+    "hybrid_results": 5
+  },
+  {
+    "kind": "record",
+    "question": "For product Branda / Fashion / PRD0000005 (product ID: PRD0000005), what is its supplier rating?",
+    "role": "Procurement Manager",
+    "product_id": "PRD0000005",
+    "field": "supplier_rating",
+    "expected": "1.53",
+    "answer": "The supplier rating for product **PRD0000005** (Branda / Fashion) is **1.53**.",
+    "rewritten_query": "Supplier rating for product PRD0000005 (Branda / Fashion)",
+    "sources": [
+      "product_id: PRD0000280\nproduct_category: Fashion\nsupplier_id: SUP0098\nsupplier_rating: 1.32\nlead_time_days: 61",
+      "product_id: PRD0069749\nproduct_category: Fashion\nsupplier_id: SUP3713\nsupplier_rating: 1.29\nlead_time_days: 87",
+      "product_id: PRD0000568\nproduct_category: Fashion\nsupplier_id: SUP0796\nsupplier_rating: 3.86\nlead_time_days: 87",
+      "product_id: PRD0000005\nproduct_category: Fashion\nsupplier_id: SUP3354\nsupplier_rating: 1.53\nlead_time_days: 63",
+      "product_id: PRD0001044\nproduct_category: Health\nsupplier_id: SUP2190\nsupplier_rating: 4.49\nlead_time_days: 2"
+    ],
+    "verdict": "PASS",
+    "reason": "Target product was retrieved and answer matches CSV.",
+    "mmr_results": 3,
+    "bm25_results": 5,
+    "hybrid_results": 5
+  },
+  {
+    "kind": "record",
+    "question": "For product Brandb / Food / PRD0000006 (product ID: PRD0000006), what is its lead time in days?",
+    "role": "Procurement Manager",
+    "product_id": "PRD0000006",
+    "field": "lead_time_days",
+    "expected": "64",
+    "answer": "The lead time for product PRD0000006 is **64 days**.",
+    "rewritten_query": "Lead time in days for Brandb Food product PRD0000006",
+    "sources": [
+      "product_id: PRD0006510\nproduct_category: Food\nsupplier_id: SUP0740\nsupplier_rating: 2.38\nlead_time_days: 77",
+      "product_id: PRD0047060\nproduct_category: Food\nsupplier_id: SUP2956\nsupplier_rating: 3.18\nlead_time_days: 32",
+      "product_id: PRD0049550\nproduct_category: Food\nsupplier_id: SUP0731\nsupplier_rating: 3.48\nlead_time_days: 26",
+      "product_id: PRD0000006\nproduct_category: Food\nsupplier_id: SUP0378\nsupplier_rating: 3.59\nlead_time_days: 64",
+      "product_id: PRD0198435\nproduct_category: Food\nsupplier_id: SUP3478\nsupplier_rating: 2.54\nlead_time_days: 58"
+    ],
+    "verdict": "PASS",
+    "reason": "Target product was retrieved and answer matches CSV.",
+    "mmr_results": 3,
+    "bm25_results": 5,
+    "hybrid_results": 5
+  },
+  {
+    "kind": "record",
+    "question": "For product Brandb / Health / PRD0000007 (product ID: PRD0000007), what is its product category?",
+    "role": "Supply Chain Manager",
+    "product_id": "PRD0000007",
+    "field": "product_category",
+    "expected": "Health",
+    "answer": "Health",
+    "rewritten_query": "Product category for product ID PRD0000007 (Brandb Health)",
+    "sources": [
+      "product_id: PRD0000007\nproduct_category: Health\nbrand: Brandb\nsku: SKU963399\ncurrent_stock: 749\nreorder_level: 378\nsafety_stock: 410\ninventory_turnover: 18.83\nsupplier_id: SUP1203\nsupplier_rating: 1.34\nlead_time_days: 63\nwarehouse_id: WH110\nwarehouse_location: South\nstorage_capacity: 93013\nutilizati",
+      "product_id: PRD0001044\nproduct_category: Health\nbrand: Branda\nsku: SKU793036\ncurrent_stock: 4500\nreorder_level: 298\nsafety_stock: 459\ninventory_turnover: 13.78\nsupplier_id: SUP2190\nsupplier_rating: 4.49\nlead_time_days: 2\nwarehouse_id: WH049\nwarehouse_location: East\nstorage_capacity: 23201\nutilizatio",
+      "product_id: PRD0000028\nproduct_category: Home\nbrand: Brandd\nsku: SKU498299\ncurrent_stock: 125\nreorder_level: 742\nsafety_stock: 388\ninventory_turnover: 7.55\nsupplier_id: SUP0003\nsupplier_rating: 1.52\nlead_time_days: 37\nwarehouse_id: WH110\nwarehouse_location: West\nstorage_capacity: 46732\nutilization_r",
+      "product_id: PRD0001052\nproduct_category: Fashion\nbrand: Brandc\nsku: SKU619794\ncurrent_stock: 2090\nreorder_level: 703\nsafety_stock: 144\ninventory_turnover: 6.06\nsupplier_id: SUP4853\nsupplier_rating: 4.62\nlead_time_days: 42\nwarehouse_id: WH124\nwarehouse_location: North\nstorage_capacity: 94982\nutilizat",
+      "product_id: PRD0001050\nproduct_category: Food\nbrand: Brandc\nsku: SKU648544\ncurrent_stock: 3655\nreorder_level: 955\nsafety_stock: 21\ninventory_turnover: 19.88\nsupplier_id: SUP0319\nsupplier_rating: 3.65\nlead_time_days: 64\nwarehouse_id: WH024\nwarehouse_location: North\nstorage_capacity: 50791\nutilization"
+    ],
+    "verdict": "PASS",
+    "reason": "Target product was retrieved and answer matches CSV.",
+    "mmr_results": 0,
+    "bm25_results": 5,
+    "hybrid_results": 5
+  },
+  {
+    "kind": "missing",
+    "question": "For product ID NONEXISTENT_PRODUCT_987654321, what is its current stock?",
+    "role": "Inventory Manager",
+    "product_id": "NONEXISTENT_PRODUCT_987654321",
+    "field": "current_stock",
+    "expected": "No matching product record",
+    "answer": "I could not find this information in the available records.",
+    "rewritten_query": "Current stock for product ID NONEXISTENT_PRODUCT_987654321",
+    "sources": [
+      "product_id: PRD0147142\nproduct_category: Electronics\nbrand: Brandd\ncurrent_stock: 390\nreorder_level: 700\nsafety_stock: 404\ninventory_turnover: 19.75\ninventory_status: LOW STOCK\nwarehouse_id: WH185\nwarehouse_location: South",
+      "product_id: PRD0016521\nproduct_category: Health\nbrand: Brandd\ncurrent_stock: 404\nreorder_level: 430\nsafety_stock: 219\ninventory_turnover: 17.52\ninventory_status: LOW STOCK\nwarehouse_id: WH347\nwarehouse_location: North",
+      "product_id: PRD0001012\nproduct_category: Home\nbrand: Brandd\ncurrent_stock: 6929\nreorder_level: 609\nsafety_stock: 313\ninventory_turnover: 19.7\ninventory_status: NORMAL STOCK\nwarehouse_id: WH357\nwarehouse_location: North",
+      "product_id: PRD0001052\nproduct_category: Fashion\nbrand: Brandc\ncurrent_stock: 2090\nreorder_level: 703\nsafety_stock: 144\ninventory_turnover: 6.06\ninventory_status: NORMAL STOCK\nwarehouse_id: WH124\nwarehouse_location: North",
+      "product_id: PRD0001050\nproduct_category: Food\nbrand: Brandc\ncurrent_stock: 3655\nreorder_level: 955\nsafety_stock: 21\ninventory_turnover: 19.88\ninventory_status: NORMAL STOCK\nwarehouse_id: WH024\nwarehouse_location: North"
+    ],
+    "verdict": "PASS",
+    "reason": "System refused the nonexistent product request.",
+    "mmr_results": 3,
+    "bm25_results": 5,
+    "hybrid_results": 5
+  },
+  {
+    "kind": "aggregate",
+    "question": "What is the total current stock across all products?",
+    "role": "Admin",
+    "product_id": "",
+    "field": "current_stock total",
+    "expected": "1000224180",
+    "answer": "The total current stock across all listed products is **6,016 units**.",
+    "rewritten_query": "Total current stock for all products",
+    "sources": [
+      "product_id: PRD0162025\nproduct_category: Home\nbrand: Brandb\nsku: SKU330944\ncurrent_stock: 144\nreorder_level: 325\nsafety_stock: 318\ninventory_turnover: 0.93\nsupplier_id: SUP4594\nsupplier_rating: 4.41\nlead_time_days: 65\nwarehouse_id: WH269\nwarehouse_location: North\nstorage_capacity: 4593\nutilization_r",
+      "product_id: PRD0004758\nproduct_category: Fashion\nbrand: Brandb\nsku: SKU918022\ncurrent_stock: 39\nreorder_level: 491\nsafety_stock: 357\ninventory_turnover: 16.92\nsupplier_id: SUP0436\nsupplier_rating: 4.45\nlead_time_days: 70\nwarehouse_id: WH406\nwarehouse_location: North\nstorage_capacity: 26279\nutilizati",
+      "product_id: PRD0131252\nproduct_category: Electronics\nbrand: Brandb\nsku: SKU382402\ncurrent_stock: 88\nreorder_level: 485\nsafety_stock: 70\ninventory_turnover: 8.13\nsupplier_id: SUP3286\nsupplier_rating: 2.57\nlead_time_days: 7\nwarehouse_id: WH344\nwarehouse_location: North\nstorage_capacity: 27836\nutilizat",
+      "product_id: PRD0001052\nproduct_category: Fashion\nbrand: Brandc\nsku: SKU619794\ncurrent_stock: 2090\nreorder_level: 703\nsafety_stock: 144\ninventory_turnover: 6.06\nsupplier_id: SUP4853\nsupplier_rating: 4.62\nlead_time_days: 42\nwarehouse_id: WH124\nwarehouse_location: North\nstorage_capacity: 94982\nutilizat",
+      "product_id: PRD0001050\nproduct_category: Food\nbrand: Brandc\nsku: SKU648544\ncurrent_stock: 3655\nreorder_level: 955\nsafety_stock: 21\ninventory_turnover: 19.88\nsupplier_id: SUP0319\nsupplier_rating: 3.65\nlead_time_days: 64\nwarehouse_id: WH024\nwarehouse_location: North\nstorage_capacity: 50791\nutilization"
+    ],
+    "verdict": "FAIL",
+    "reason": "Aggregate answer differs from CSV calculation. Top-k retrieval may not contain enough records to calculate a dataset-wide result.",
+    "mmr_results": 3,
+    "bm25_results": 5,
+    "hybrid_results": 5
+  },
+  {
+    "kind": "aggregate",
+    "question": "How many products are currently classified as low stock?",
+    "role": "Admin",
+    "product_id": "",
+    "field": "low_stock_count",
+    "expected": "10094",
+    "answer": "0",
+    "rewritten_query": "Number of products with low stock.",
+    "sources": [
+      "product_id: PRD0001052\nproduct_category: Fashion\nbrand: Brandc\nsku: SKU619794\ncurrent_stock: 2090\nreorder_level: 703\nsafety_stock: 144\ninventory_turnover: 6.06\nsupplier_id: SUP4853\nsupplier_rating: 4.62\nlead_time_days: 42\nwarehouse_id: WH124\nwarehouse_location: North\nstorage_capacity: 94982\nutilizat",
+      "product_id: PRD0001050\nproduct_category: Food\nbrand: Brandc\nsku: SKU648544\ncurrent_stock: 3655\nreorder_level: 955\nsafety_stock: 21\ninventory_turnover: 19.88\nsupplier_id: SUP0319\nsupplier_rating: 3.65\nlead_time_days: 64\nwarehouse_id: WH024\nwarehouse_location: North\nstorage_capacity: 50791\nutilization",
+      "product_id: PRD0001049\nproduct_category: Fashion\nbrand: Brandb\nsku: SKU447891\ncurrent_stock: 2206\nreorder_level: 323\nsafety_stock: 211\ninventory_turnover: 17.37\nsupplier_id: SUP0984\nsupplier_rating: 2.89\nlead_time_days: 17\nwarehouse_id: WH430\nwarehouse_location: East\nstorage_capacity: 88786\nutilizat",
+      "product_id: PRD0001048\nproduct_category: Health\nbrand: Brandc\nsku: SKU679503\ncurrent_stock: 8969\nreorder_level: 75\nsafety_stock: 213\ninventory_turnover: 15.68\nsupplier_id: SUP1215\nsupplier_rating: 2.77\nlead_time_days: 8\nwarehouse_id: WH404\nwarehouse_location: South\nstorage_capacity: 20800\nutilizatio",
+      "product_id: PRD0001047\nproduct_category: Home\nbrand: Branda\nsku: SKU470226\ncurrent_stock: 7110\nreorder_level: 626\nsafety_stock: 414\ninventory_turnover: 11.63\nsupplier_id: SUP3547\nsupplier_rating: 2.94\nlead_time_days: 35\nwarehouse_id: WH098\nwarehouse_location: West\nstorage_capacity: 49111\nutilization"
+    ],
+    "verdict": "FAIL",
+    "reason": "Aggregate answer differs from CSV calculation. Top-k retrieval may not contain enough records to calculate a dataset-wide result.",
+    "mmr_results": 0,
+    "bm25_results": 5,
+    "hybrid_results": 5
+  }
+]
